@@ -3,7 +3,7 @@
 
 ```c
 #define _CRT_SECURE_NO_WARNINGS
-#include <windows.h> // для тестового запуска в консоли на домашнем пк - отключить в обычных условиях
+#include <windows.h> // для тестового запуска в консоли на домашнем пк
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
