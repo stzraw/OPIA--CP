@@ -499,7 +499,7 @@ int plot_console_graph( IntervalParams params )
             plot_pts[points_count].is_valid = 0;
         }
         points_count++;
-    } // for
+    } 
 
     if( !valid_found )
     {
@@ -542,10 +542,10 @@ int plot_console_graph( IntervalParams params )
             {
                 printf( " " );
             }
-        } // for
+        } 
         printf( "\n" );
         row_y -= step_y;
-    } // for
+    } 
 
     printf( "          +" );
     for( col_idx = 0; col_idx < points_count; col_idx++ )
