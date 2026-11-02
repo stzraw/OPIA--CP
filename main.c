@@ -1,5 +1,5 @@
 #define _CRT_SECURE_NO_WARNINGS
-#include <windows.h> // для тестового запуска в консоли на домашнем пк - отключить в обычных условиях
+#include <windows.h> // для тестового запуска в консоли на домашнем пк
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
@@ -495,7 +495,7 @@ int plot_console_graph( IntervalParams params )
             plot_pts[points_count].is_valid = 0;
         }
         points_count++;
-    } // for
+    } 
 
     if( !valid_found )
     {
@@ -538,10 +538,10 @@ int plot_console_graph( IntervalParams params )
             {
                 printf( " " );
             }
-        } // for
+        } 
         printf( "\n" );
         row_y -= step_y;
-    } // for
+    } 
 
     printf( "          +" );
     for( col_idx = 0; col_idx < points_count; col_idx++ )
